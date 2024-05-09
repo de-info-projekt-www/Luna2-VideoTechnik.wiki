@@ -11,3 +11,9 @@ Handy hängt bei dem Notausgangschild und filmt die Totale durchgängig
 ![WhatsApp Bild 2024-05-08 um 09 17 44_2f2be46e](https://github.com/xdrummer/Luna2-VideoTechnik/assets/68500225/037d1756-1751-4ff8-9039-da0d745726b0)
 
 Handy stehen auf Stativen und filmen die Seiten durchgängig
+
+# (Cam 4) (Sicht der Kamera)
+
+![IMG_3593](https://github.com/xdrummer/Luna2-VideoTechnik/assets/75936969/efe84b7c-da89-4041-9329-66795912955b)
+
+Handy auf Stativ oben unter der Decke
