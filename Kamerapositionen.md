@@ -18,7 +18,7 @@ Handy stehen auf Stativen und filmen die Seiten durchgängig
 
 Handy steht auf Stativ oben unter der Decke
 
-Bedienung nur durch Tobi/Jan
+Bedienung nur durch Tobi / Jan oder Jarre
 
 # Cam 5/6 -- Mobile Kamera
 
