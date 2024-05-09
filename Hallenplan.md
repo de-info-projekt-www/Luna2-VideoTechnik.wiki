@@ -4,6 +4,6 @@
 
 # Gesetzte Kamerapositionen
 
-![PlanKamerapositionen](https://github.com/xdrummer/Luna2-VideoTechnik/assets/68500225/62336845-704d-4331-b660-f876fd670546)
+![PlanKamerapositionen](https://github.com/xdrummer/Luna2-VideoTechnik/assets/68500225/410ded6e-d699-419c-a83f-5c36cad0026d)
 
 
