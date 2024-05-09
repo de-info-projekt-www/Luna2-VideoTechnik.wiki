@@ -2,4 +2,5 @@
 
 Hier zu sehen: der Hallenplan
 
-[Backstage_Aufbau_Luna_2.0_.pdf](https://github.com/xdrummer/Luna2-VideoTechnik/files/15266943/Backstage_Aufbau_Luna_2.0_.pdf)
+![image](https://github.com/xdrummer/Luna2-VideoTechnik/assets/75936969/5a807d04-a508-4bac-8d6c-096d356fdf13)
+
