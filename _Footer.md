@@ -1,3 +1,0 @@
-## hier zu finden:
-
-Hallenplan
