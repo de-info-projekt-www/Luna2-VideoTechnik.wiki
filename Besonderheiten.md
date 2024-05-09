@@ -1,4 +1,4 @@
-**## Wichtige Hinweise für das Team**
+## **Wichtige Hinweise für das Team**
 
 1. schwarze / dunkle Kleidung (T-Shirts wahrscheinlich gestellt)
 2. keine Schauspieler behindern
