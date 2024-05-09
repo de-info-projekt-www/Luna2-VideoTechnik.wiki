@@ -17,4 +17,5 @@ Handy stehen auf Stativen und filmen die Seiten durchgängig
 ![IMG_3594](https://github.com/xdrummer/Luna2-VideoTechnik/assets/68500225/18e4a834-62a4-4993-9957-a8375d5ab67b)
 
 Handy steht auf Stativ oben unter der Decke
+
 Bedienung nur durch Tobi/Jan
