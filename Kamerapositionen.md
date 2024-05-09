@@ -20,7 +20,7 @@ Handy steht auf Stativ oben unter der Decke
 
 Bedienung nur durch Tobi/Jan
 
-# Cam 5 -- Mobile Kamera
+# Cam 5/6 -- Mobile Kamera
 
 Mobiles Aufnehmen. Möglich direkt vor / auf der Bühne, zum Orchester hin, etc. 
-Optimal Laris mit der guten Kamera.
+Optimal Laris mit der guten Kamera und wenn vorhanden noch ein weiteres Handy.
