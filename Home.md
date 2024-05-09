@@ -2,7 +2,7 @@
 
 [ToDo](https://github.com/users/xdrummer/projects/6)
 
-[Kamerabelegung](https://github.com/users/xdrummer/projects/7)
+[Kamerabelegung](https://github.com/users/xdrummer/projects/8)
 ## Hier zu finden:
 
 Hallenplan 
