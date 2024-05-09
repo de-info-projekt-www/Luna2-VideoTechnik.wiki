@@ -5,9 +5,9 @@
 ## Hier zu finden:
 
 Hallenplan 
-> Plan der Halle
-> Gesetzte Kamerapositionen
+* Plan der Halle
+* Gesetzte Kamerapositionen
 
 Kamerapositionen
-> Fotos der Positionen
+* Fotos der Positionen
 
